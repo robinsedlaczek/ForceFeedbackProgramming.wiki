@@ -2,4 +2,4 @@
 
 - [Contribution Guidelines](https://github.com/robinsedlaczek/ForceFeedbackProgramming/wiki/Contribution-Guidelines) - Want to help us? Great! Read how to contribute to our project.
 - [Issue Workflow](https://github.com/robinsedlaczek/ForceFeedbackProgramming/wiki/Issue-Workflow) - Read about our development process regarding the issue handling.
-- [Coding Conventions](#coding-conventions) - Our C# coding conventions.
+- [Coding Conventions](https://github.com/robinsedlaczek/ForceFeedbackProgramming/wiki/Coding-Conventions) - Our C# coding conventions.
