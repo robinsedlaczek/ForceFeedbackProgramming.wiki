@@ -1,6 +1,6 @@
 We would love to see contributions from you! If you want to help us, please feel free. But there are several issues that you should keep in mind when contributing to Force Feedback Programming. Please follow the contribution guidelines that are defined below.
 
-# Commit Messages
+## 1. Commit Messages
 
 Please format commit messages as follows. As the .NET team does, we like to point to this [blog post](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html) about commit messages as well.
 
