@@ -5,7 +5,7 @@ We would love to see contributions from you! If you want to help us, please feel
 1. We are committed to the [Contributor Covenant](http://contributor-covenant.org/) and will enforce the code of conduct. As a contributor, you are expected to also commit to it.
 1. Please follow our [Issue Workflow](https://github.com/robinsedlaczek/ForceFeedbackProgramming/wiki/Issue-Workflow).
 1. Please follow our [Coding Conventions](https://github.com/robinsedlaczek/ForceFeedbackProgramming/wiki/Coding-Conventions) and ensure that your code applies to them. 
-1. Talk to us! Use issues for discussions or reach us on Gitter before submitting code.
+1. Talk to us! Use issues for discussions or reach us on [Gitter](https://gitter.im/robinsedlaczek/ForceFeedbackProgramming?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge) before submitting code.
 1. Send us suggestions! Please use issues for feature requests, ideas, bugs etc.
 1. Please ask us, how you can help. Especially if you do not know where to start. We will discuss and assign an issue to you.
 1. Keep the discussions focused. When a new or related topic comes up it's often better to create new issue than to side track the discussion.
