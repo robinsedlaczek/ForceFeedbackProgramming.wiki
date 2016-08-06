@@ -10,6 +10,8 @@ That's why we're asking you, dear contributer, to follow our plan. Please focus 
 
 Consider the milestones as columns on a Kanban board:
 
+```
 Feedback | Backlog | Ready for progress | In progress | Approve
+```
 
 Issues should be flowing across this board from left to right.
