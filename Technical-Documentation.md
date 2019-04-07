@@ -1,2 +1,2 @@
-# [Prerequisites]
-# [Architecture]
+# Prerequisites
+# Architecture
